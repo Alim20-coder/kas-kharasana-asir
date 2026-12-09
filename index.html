@@ -11,7 +11,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="geo.region" content="SA-14">
 <meta name="geo.placename" content="محايل، عسير">
-<meta name="theme-color" content="#0e1013">
+<meta name="theme-color" content="#141923">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:title" content="قص وتكسير وتخريم الخرسانة والجدران - عسير ونجران">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <script type="application/ld+json">
@@ -43,127 +43,143 @@
 </script>
 <style>
 :root{
---k:#0e1013;
---k2:#1a1d22;
---g1:#f4f5f7;
---g2:#e2e4e8;
---g3:#8c929b;
---g4:#33373e;
---sh:0 16px 38px rgba(14,16,19,.16);
+--k:#141923;
+--k2:#1e2636;
+--acc:#d97706;
+--acc2:#f59e0b;
+--acc-soft:rgba(217,119,6,.12);
+--g1:#f8f7f4;
+--g2:#e6e4de;
+--g3:#64748b;
+--g4:#475569;
+--sh:0 14px 34px rgba(20,25,35,.08);
+--sh-lg:0 20px 44px rgba(20,25,35,.14);
 }
 html{scroll-behavior:smooth}
-body{font-family:'Tajawal',sans-serif;color:var(--k);overflow-x:hidden;line-height:2;background:#fff}
+body{font-family:'Tajawal',sans-serif;color:var(--k);overflow-x:hidden;line-height:1.85;background:#fff}
 a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--g3);outline-offset:3px}
-h1,h2,h3,h4{font-family:'Lalezar','Tajawal',sans-serif;font-weight:400;line-height:1.45;color:var(--k)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3,h4{font-family:'Cairo','Tajawal',sans-serif;font-weight:800;line-height:1.38;color:var(--k)}
 p,li,td,th,label,summary{color:var(--g4)}
 strong{color:var(--k)}
-h1{font-size:clamp(2rem,5vw,3.3rem)}
-h2{font-size:clamp(1.75rem,3.6vw,2.6rem)}
-h2::after{content:"";display:block;width:76px;height:5px;margin-top:10px;border-radius:5px;background:linear-gradient(90deg,var(--k),var(--g3),var(--k)) 0 0/200%;animation:sh 3s linear infinite}
+h1{font-size:clamp(2.1rem,4.6vw,3.35rem);font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(1.65rem,3.2vw,2.45rem);font-weight:800}
+h2::after{content:"";display:block;width:68px;height:4px;margin-top:12px;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc)) 0 0/200%;animation:sh 4s linear infinite}
 
 .dk,.dk h1,.dk h2,.dk h3,.dk h4,.dk p,.dk li,.dk td,.dk th,.dk label,.dk summary,.dk strong,.dk span{color:#fff!important}
-.dk h2::after{background:linear-gradient(90deg,#fff,var(--g3),#fff) 0 0/200%}
+.dk p,.dk span{color:rgba(255,255,255,.88)!important}
+.dk h2::after{background:linear-gradient(90deg,var(--acc2),#fff,var(--acc2)) 0 0/200%}
 
-.hd{text-align:center;max-width:780px;margin:0 auto 44px}
-.hd h2::after{margin:10px auto 0}
-.hd p{font-size:1.1rem;font-weight:500}
-section{padding:84px 0;position:relative;overflow:hidden;scroll-margin-top:70px}
+.hd{text-align:center;max-width:760px;margin:0 auto 46px}
+.hd h2::after{margin:12px auto 0}
+.hd p{font-size:1.08rem;font-weight:500;margin-top:10px}
+section{padding:80px 0;position:relative;overflow:hidden;scroll-margin-top:72px}
 section>.container{position:relative;z-index:2}
 
-.b-dot{background:radial-gradient(#cfd3d9 1.4px,transparent 1.4px) 0 0/22px 22px,var(--g1)}
-.b-wave{background:linear-gradient(180deg,#fff,var(--g1))}
-.b-grid{background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/38px 38px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/38px 38px,linear-gradient(135deg,#0e1013,#262a30)}
-.b-diag{background:repeating-linear-gradient(45deg,#121519 0 18px,#1b1f25 18px 36px)}
-.ov{background:linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.76)),var(--bg) center/cover fixed}
-.ov.dk{background:linear-gradient(rgba(10,12,15,.72),rgba(10,12,15,.64)),var(--bg) center/cover fixed}
+.b-dot{background:radial-gradient(#dcd9d0 1.2px,transparent 1.2px) 0 0/24px 24px,var(--g1)}
+.b-wave{background:linear-gradient(180deg,#ffffff 0%,var(--g1) 100%)}
+.b-light{background:#fff}
+.b-grid{background:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(135deg,#141923,#1f2838)}
+.b-diag{background:linear-gradient(135deg,#161d29 0%,#222c3d 100%)}
+.ov{background:linear-gradient(rgba(255,255,255,.90),rgba(248,247,244,.86)),var(--bg) center/cover}
+.ov.dk{background:linear-gradient(135deg,rgba(20,25,35,.56),rgba(20,25,35,.40)),var(--bg) center/cover}
 
 .sp::before,.sp::after{content:"";position:absolute;border-radius:50%;z-index:1;pointer-events:none}
-.sp::before{width:280px;height:280px;top:-95px;left:-95px;background:radial-gradient(circle,rgba(154,160,168,.35),transparent 70%);animation:fl 9s ease-in-out infinite}
-.sp::after{width:190px;height:190px;bottom:-65px;right:-65px;border:26px solid rgba(154,160,168,.2);animation:fl 11s ease-in-out infinite reverse}
+.sp::before{width:280px;height:280px;top:-110px;left:-110px;background:radial-gradient(circle,rgba(217,119,6,.10),transparent 70%);animation:fl 9s ease-in-out infinite}
+.sp::after{width:200px;height:200px;bottom:-80px;right:-80px;border:24px solid rgba(217,119,6,.07);animation:fl 11s ease-in-out infinite reverse}
 
-.nv{background:rgba(14,16,19,.97);padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);z-index:1030}
-.nv .navbar-brand{color:#fff;font:400 1.55rem 'Lalezar'}
-.nv .navbar-brand span{color:#c2c7ce}
-.nv .nav-link{color:#fff!important;font-weight:700;font-size:.92rem;position:relative;transition:.3s;padding-inline:8px!important;white-space:nowrap}
-.nv .nav-link:hover{color:#d0d4da!important}
-.nv .nav-link::after{content:"";position:absolute;bottom:2px;right:8px;left:8px;height:2px;background:#fff;transform:scaleX(0);transition:.3s}
+.nv{background:rgba(20,25,35,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:12px 0;border-bottom:1px solid rgba(255,255,255,.10);z-index:1030}
+.nv .navbar-brand{color:#fff;font:800 1.4rem 'Cairo',sans-serif;display:inline-flex;align-items:center;gap:6px}
+.nv .navbar-brand span{color:var(--acc2)}
+.nv .nav-link{color:rgba(255,255,255,.9)!important;font-weight:700;font-size:.92rem;position:relative;transition:.2s ease;padding-inline:8px!important;white-space:nowrap}
+.nv .nav-link:hover{color:var(--acc2)!important}
+.nv .nav-link::after{content:"";position:absolute;bottom:2px;right:8px;left:8px;height:2px;background:var(--acc2);transform:scaleX(0);transition:.25s ease}
 .nv .nav-link:hover::after{transform:scaleX(1)}
-.mob-btn{display:none;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.3);border-radius:10px;background:rgba(255,255,255,.08);color:#fff;font-size:28px;width:44px;height:44px;cursor:pointer;transition:.3s}
-.mob-btn:hover{background:#fff;color:var(--k)}
+.mob-btn{display:none;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:rgba(255,255,255,.08);color:#fff;font-size:26px;width:44px;height:44px;cursor:pointer;transition:.2s ease}
+.mob-btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
 
-.mob-menu{background:#0e1013!important;color:#fff!important;width:82%!important;max-width:340px!important;border-left:1px solid rgba(255,255,255,.15);z-index:1055}
-.mob-menu .offcanvas-header{background:#15181e;border-bottom:1px solid rgba(255,255,255,.12);padding:16px 20px}
+.mob-menu{background:#141923!important;color:#fff!important;width:82%!important;max-width:340px!important;border-left:1px solid rgba(255,255,255,.12);z-index:1055}
+.mob-menu .offcanvas-header{background:#1b2230;border-bottom:1px solid rgba(255,255,255,.1);padding:16px 20px}
 .mob-menu .offcanvas-body{padding:18px 20px}
-.mob-menu .mob-link{display:flex;align-items:center;justify-content:space-between;padding:13px 10px;border-bottom:1px solid rgba(255,255,255,.1);color:#fff!important;font-weight:700;font-size:1.05rem;transition:.25s}
-.mob-menu .mob-link:hover{background:rgba(255,255,255,.08);padding-right:16px}
+.mob-menu .mob-link{display:flex;align-items:center;justify-content:space-between;padding:13px 10px;border-bottom:1px solid rgba(255,255,255,.08);color:#fff!important;font-weight:700;font-size:1.03rem;transition:.2s ease}
+.mob-menu .mob-link:hover{background:rgba(217,119,6,.15);color:var(--acc2)!important;padding-right:16px}
 
 .sn{position:relative;overflow:hidden}
-.sn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:.75s}
+.sn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:.7s}
 .sn:hover::after{left:140%}
-.bt{display:inline-flex;align-items:center;gap:8px;margin:4px;padding:13px 28px;border-radius:50px;font-weight:700;border:2px solid var(--k);background:var(--k);color:#fff!important;transition:.35s;box-shadow:0 8px 20px rgba(14,16,19,.18);cursor:pointer}
-.bt:hover{background:#fff;color:var(--k)!important;transform:translateY(-3px)}
-.dk .bt{background:transparent;border-color:#fff;color:#fff!important}
-.dk .bt:hover,.dk .bt.lt{background:#fff;color:var(--k)!important}
-.dk .bt.lt:hover{background:transparent;color:#fff!important}
-.gt{background:linear-gradient(90deg,#fff,#b0b5bd,#fff) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:sh 4s linear infinite}
+.bt{display:inline-flex;align-items:center;gap:8px;margin:4px;padding:12px 26px;border-radius:50px;font-weight:700;border:2px solid var(--acc);background:var(--acc);color:#fff!important;transition:transform .25s cubic-bezier(.4,0,.2,1),background .2s ease,border-color .2s ease,box-shadow .2s ease;box-shadow:0 8px 20px rgba(217,119,6,.24);cursor:pointer}
+.bt:hover{background:#b45309;border-color:#b45309;color:#fff!important;transform:translateY(-2px);box-shadow:0 12px 24px rgba(217,119,6,.32)}
+.bt:active{transform:scale(.97)}
+.bt.wa-btn{background:#16a34a;border-color:#16a34a;box-shadow:0 8px 20px rgba(22,163,74,.24)}
+.bt.wa-btn:hover{background:#15803d;border-color:#15803d}
+.dk .bt{background:var(--acc);border-color:var(--acc);color:#fff!important}
+.dk .bt:hover{background:var(--acc2);border-color:var(--acc2);color:#141923!important}
+.dk .bt.lt{background:#fff;border-color:#fff;color:var(--k)!important;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.dk .bt.lt:hover{background:var(--acc2);border-color:var(--acc2);color:#141923!important}
+.gt{background:linear-gradient(90deg,var(--acc2),#fde68a,var(--acc2)) 0 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:sh 4s linear infinite}
 
-.hero{min-height:80vh;display:flex;align-items:center;padding:105px 0 55px;background:linear-gradient(105deg,rgba(10,12,15,.82),rgba(10,12,15,.46)),url("css/p (1).jpeg") center/cover fixed}
-.hero::after{content:"";position:absolute;width:480px;height:480px;left:-180px;bottom:-220px;border:55px solid rgba(255,255,255,.05);border-radius:50%;animation:fl 12s ease-in-out infinite;pointer-events:none}
-.hero .lead{max-width:650px;font-size:1.1rem;margin-bottom:20px;line-height:1.85}
+.hero{min-height:80vh;display:flex;align-items:center;padding:110px 0 60px;background:linear-gradient(105deg,rgba(20,25,35,.72) 0%,rgba(20,25,35,.42) 52%,rgba(20,25,35,.14) 100%),url("css/p (1).jpeg") center/cover}
+.hero::after{content:"";position:absolute;width:440px;height:440px;left:-180px;bottom:-220px;border:48px solid rgba(245,158,11,.10);border-radius:50%;animation:fl 12s ease-in-out infinite;pointer-events:none}
+.hero .lead{max-width:630px;font-size:1.12rem;margin-bottom:24px;line-height:1.85;color:rgba(255,255,255,.94)!important}
 
-.cd{display:block;height:100%;position:relative;overflow:hidden;background:#fff;border:1px solid var(--g2);border-radius:18px;padding:26px;transition:.35s}
-.cd:hover{transform:translateY(-8px);box-shadow:var(--sh);border-color:var(--k)}
-.cd i.ic{display:grid;place-items:center;width:58px;height:58px;margin-bottom:14px;border-radius:15px;background:var(--k);color:#fff;font-size:28px;transition:.4s}
-.cd:hover i.ic{transform:rotate(-8deg) scale(1.1)}
-.cd h3{font-size:1.4rem;margin-bottom:10px;color:var(--k)}
-.cd p{margin:0;color:var(--g4);font-size:1rem}
-.dk .cd{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);backdrop-filter:blur(4px)}
-.dk .cd i.ic{background:#fff;color:var(--k)}
-.dk .cd:hover{border-color:#fff}
+.cd{display:block;height:100%;position:relative;overflow:hidden;background:#fff;border:1px solid var(--g2);border-radius:18px;padding:26px;transition:transform .25s cubic-bezier(.4,0,.2,1),box-shadow .25s ease,border-color .25s ease;box-shadow:0 4px 16px rgba(20,25,35,.04)}
+.cd:hover{transform:translateY(-6px);box-shadow:var(--sh-lg);border-color:var(--acc)}
+.cd i.ic{display:grid;place-items:center;width:56px;height:56px;margin-bottom:14px;border-radius:14px;background:var(--acc-soft);color:var(--acc);font-size:26px;transition:.3s ease}
+.cd:hover i.ic{background:var(--acc);color:#fff;transform:rotate(-6deg) scale(1.06)}
+.cd h3{font-size:1.28rem;margin-bottom:10px;color:var(--k)}
+.cd p{margin:0;color:var(--g4);font-size:.98rem;line-height:1.75}
+.dk .cd{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.dk .cd i.ic{background:rgba(245,158,11,.18);color:var(--acc2)}
+.dk .cd:hover{border-color:var(--acc2);background:rgba(255,255,255,.10)}
+.dk .cd:hover i.ic{background:var(--acc2);color:#141923}
 
 .srv-card{padding:0;display:flex;flex-direction:column}
 .srv-img-wrap{position:relative;height:220px;overflow:hidden;background:var(--k)}
-.srv-img-wrap img{width:100%;height:100%;object-fit:cover;transition:.6s}
-.srv-card:hover .srv-img-wrap img{transform:scale(1.09)}
-.srv-badge{position:absolute;top:14px;right:14px;background:rgba(14,16,19,.9);color:#fff!important;padding:5px 14px;border-radius:30px;font-size:.84rem;font-weight:700;border:1px solid rgba(255,255,255,.25)}
+.srv-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.srv-card:hover .srv-img-wrap img{transform:scale(1.07)}
+.srv-badge{position:absolute;top:14px;right:14px;background:rgba(20,25,35,.86);backdrop-filter:blur(6px);color:#fff!important;padding:5px 14px;border-radius:30px;font-size:.82rem;font-weight:700;border:1px solid rgba(245,158,11,.45)}
 .srv-body{padding:24px;flex:1;display:flex;flex-direction:column}
-.srv-body h3{font-size:1.44rem;margin-bottom:10px;color:var(--k)}
+.srv-body h3{font-size:1.3rem;margin-bottom:10px;color:var(--k)}
 .srv-body p{margin-bottom:18px;flex:1;color:var(--g4)}
-.srv-link{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--k);transition:.3s;background:none;border:0;padding:0;cursor:pointer}
-.srv-card:hover .srv-link{gap:10px}
+.srv-link{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--acc);transition:.2s ease;background:none;border:0;padding:0;cursor:pointer}
+.srv-card:hover .srv-link{gap:10px;color:#b45309}
 
-.st{padding:16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);transition:.3s}
-.st:hover{transform:translateY(-5px);border-color:#fff}
-.st b{display:block;font:400 clamp(2.4rem,6vw,3.7rem)/1.15 'Lalezar';color:#fff}
-.st span{font-weight:700}
+.st{padding:18px 14px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:.25s ease}
+.st:hover{transform:translateY(-4px);border-color:var(--acc2);background:rgba(255,255,255,.09)}
+.st b{display:block;font:900 clamp(2.2rem,5vw,3.3rem)/1.15 'Cairo',sans-serif;color:var(--acc2)!important}
+.st span{font-weight:700;font-size:.96rem}
 
 .fr{position:relative;z-index:0}
-.fr::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--k);border-radius:20px;z-index:-1;transition:.4s}
-.dk .fr::before{border-color:#fff}
+.fr::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--acc);border-radius:20px;z-index:-1;transition:.35s ease;opacity:.8}
+.dk .fr::before{border-color:var(--acc2)}
 .fr:hover::before{inset:0}
-.im{width:100%;aspect-ratio:4/3;max-height:380px;object-fit:cover;border-radius:20px;box-shadow:var(--sh)}
+.im{width:100%;aspect-ratio:4/3;max-height:380px;object-fit:cover;border-radius:20px;box-shadow:var(--sh-lg)}
 
-.cmp-wrap{position:relative;width:100%;aspect-ratio:16/10;max-height:440px;border-radius:20px;overflow:hidden;box-shadow:var(--sh);user-select:none;border:2px solid #fff}
+.cmp-wrap{position:relative;width:100%;aspect-ratio:16/10;max-height:440px;border-radius:20px;overflow:hidden;box-shadow:var(--sh-lg);user-select:none;border:2px solid rgba(255,255,255,.85)}
 .cmp-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cmp-before{clip-path:inset(0 0 0 50%)}
-.cmp-line{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.6);transform:translateX(-50%);pointer-events:none}
-.cmp-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--k);color:#fff;border:3px solid #fff;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.cmp-line{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.5);transform:translateX(-50%);pointer-events:none}
+.cmp-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--acc);color:#fff;border:3px solid #fff;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 16px rgba(0,0,0,.35)}
 .cmp-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5}
-.cmp-tag{position:absolute;top:14px;background:rgba(14,16,19,.9);color:#fff!important;padding:5px 14px;border-radius:30px;font-size:.85rem;font-weight:700;z-index:3;pointer-events:none;border:1px solid rgba(255,255,255,.25)}
+.cmp-tag{position:absolute;top:14px;background:rgba(20,25,35,.85);backdrop-filter:blur(6px);color:#fff!important;padding:5px 14px;border-radius:30px;font-size:.84rem;font-weight:700;z-index:3;pointer-events:none;border:1px solid rgba(255,255,255,.25)}
 .cmp-tag.r{right:14px}
 .cmp-tag.l{left:14px}
 
 .gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.gl a{position:relative;display:block;height:200px;border-radius:16px;overflow:hidden;background:var(--g2);box-shadow:0 6px 16px rgba(0,0,0,.08)}
-.gl img{width:100%;height:100%;object-fit:cover;transition:.6s}
-.gl a::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-size:44px;color:#fff;background:rgba(14,16,19,.52);opacity:0;transition:.4s}
+.gl a{position:relative;display:block;height:200px;border-radius:16px;overflow:hidden;background:var(--g2);box-shadow:0 6px 16px rgba(20,25,35,.08)}
+.gl a.gl-hidden{display:none}
+.gl.show-all a.gl-hidden{display:block}
+.gl img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gl a::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-size:40px;color:#fff;background:rgba(20,25,35,.42);opacity:0;transition:.3s ease}
 .gl a:hover::after{opacity:1}
-.gl a:hover img{transform:scale(1.12) rotate(1deg)}
+.gl a:hover img{transform:scale(1.08)}
 
-.ch{display:inline-flex;align-items:center;gap:7px;margin:6px;padding:9px 20px;border-radius:50px;background:#fff;border:1px solid var(--g2);color:var(--k);font-weight:700;transition:.3s}
-.ch:hover{background:var(--k);color:#fff!important;transform:translateY(-3px)}
-.dk .ch{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff!important}
+.ch{display:inline-flex;align-items:center;gap:7px;margin:5px;padding:8px 18px;border-radius:50px;background:#fff;border:1px solid var(--g2);color:var(--k);font-weight:700;font-size:.94rem;transition:.2s ease;box-shadow:0 2px 8px rgba(20,25,35,.04)}
+.ch i{color:var(--acc)}
+.ch:hover{background:var(--acc);border-color:var(--acc);color:#fff!important;transform:translateY(-2px)}
+.ch:hover i{color:#fff}
+.dk .ch{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff!important;backdrop-filter:blur(6px)}
+.dk .ch i{color:var(--acc2)}
 
 .mq{overflow:hidden;direction:ltr}
 #mq{display:flex;width:max-content;animation:mq 42s linear infinite;direction:rtl}
@@ -176,57 +192,59 @@ section>.container{position:relative;z-index:2}
 .tbl-wrap th,.tbl-wrap td{padding:16px 18px;vertical-align:middle}
 .tbl-wrap tbody td{color:var(--g4)}
 .tbl-wrap tbody td strong{color:var(--k)}
-.tbl-wrap tbody tr{transition:.25s}
+.tbl-wrap tbody tr{transition:.2s ease}
 .tbl-wrap tbody tr:hover{background:var(--g1)}
 
-.rv-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:26px;height:100%;transition:.35s}
-.rv-card:hover{transform:translateY(-6px);border-color:#fff}
-.stars{color:#f5c542!important;font-size:1.1rem;margin-bottom:12px}
+.rv-card{background:#fff;border:1px solid var(--g2);border-radius:18px;padding:26px;height:100%;transition:.25s ease;box-shadow:0 6px 20px rgba(20,25,35,.05)}
+.rv-card:hover{transform:translateY(-5px);border-color:var(--acc);box-shadow:var(--sh-lg)}
+.stars{color:var(--acc2)!important;font-size:1.1rem;margin-bottom:12px}
 
-.sec-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:12px;background:#fff;border:1px solid var(--g2);margin-bottom:10px;width:100%}
-.sec-pill i{color:var(--k);font-size:1.3rem}
+.sec-pill{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#fff;border:1px solid var(--g2);margin-bottom:10px;width:100%;transition:.2s ease}
+.sec-pill:hover{border-color:var(--acc)}
+.sec-pill i{color:var(--acc);font-size:1.25rem}
 .sec-pill span{color:var(--k);font-weight:700}
 
-.city-card{background:#fff;border:1px solid var(--g2);border-radius:18px;padding:22px;height:100%;transition:.35s;border-top:4px solid var(--k)}
-.city-card:hover{transform:translateY(-6px);box-shadow:var(--sh)}
-.city-card h3{color:var(--k);font-size:1.35rem;margin-bottom:8px}
+.city-card{background:#fff;border:1px solid var(--g2);border-radius:18px;padding:24px;height:100%;transition:.25s ease;border-top:4px solid var(--acc);box-shadow:0 6px 18px rgba(20,25,35,.04)}
+.city-card:hover{transform:translateY(-5px);box-shadow:var(--sh-lg)}
+.city-card h3{color:var(--k);font-size:1.28rem;margin-bottom:8px}
+.city-card h3 i{color:var(--acc)}
 .city-card p{color:var(--g4);margin:0;font-size:.97rem}
 
 .art-modal .modal-content{border-radius:24px;border:2px solid var(--k);overflow:hidden}
 .art-modal .modal-header{background:var(--k);color:#fff;padding:18px 26px;border-bottom:0}
-.art-modal .modal-header h3{color:#fff!important;margin:0;font-size:1.65rem}
+.art-modal .modal-header h3{color:#fff!important;margin:0;font-size:1.45rem}
 .art-modal .modal-body{padding:28px;background:#fff}
 .art-modal .modal-body img{width:100%;max-height:360px;object-fit:cover;border-radius:16px;margin-bottom:22px;box-shadow:var(--sh)}
-.art-modal .modal-body h4{color:var(--k);font-size:1.35rem;margin-top:18px;margin-bottom:8px}
-.art-modal .modal-body p{color:var(--g4);font-size:1.06rem;line-height:2}
+.art-modal .modal-body h4{color:var(--k);font-size:1.25rem;margin-top:18px;margin-bottom:8px}
+.art-modal .modal-body p{color:var(--g4);font-size:1.03rem;line-height:1.9}
 .art-modal .modal-footer{background:var(--g1);border-top:1px solid var(--g2);padding:16px 26px}
 
-.fq{background:#fff;border:1px solid var(--g2);border-radius:15px;padding:18px 22px;margin-bottom:14px;transition:.3s}
-.fq[open]{border-color:var(--k);box-shadow:var(--sh)}
-.fq summary{cursor:pointer;font-weight:800;font-size:1.08rem;color:var(--k);list-style:none;padding-left:28px;position:relative}
-.fq summary::after{content:"+";position:absolute;left:0;top:50%;transform:translateY(-50%);font-size:24px;line-height:1;color:var(--k)}
+.fq{background:#fff;border:1px solid var(--g2);border-radius:15px;padding:18px 22px;margin-bottom:14px;transition:.25s ease}
+.fq[open]{border-color:var(--acc);box-shadow:var(--sh)}
+.fq summary{cursor:pointer;font-weight:800;font-size:1.06rem;color:var(--k);list-style:none;padding-left:28px;position:relative}
+.fq summary::after{content:"+";position:absolute;left:0;top:50%;transform:translateY(-50%);font-size:24px;line-height:1;color:var(--acc)}
 .fq[open] summary::after{content:"−"}
 .fq p{margin:12px 0 0;color:var(--g4)}
 
-.fm{background:rgba(255,255,255,.96);border-radius:22px;padding:34px;box-shadow:var(--sh);border:1px solid var(--g2)}
+.fm{background:#fff;border-radius:22px;padding:34px;box-shadow:var(--sh-lg);border:1px solid var(--g2)}
 .fm label{color:var(--k);font-weight:700}
 .fm .form-control,.fm .form-select{padding:12px 15px;border-radius:12px;border:1px solid var(--g2);color:var(--k)}
-.fm .form-control:focus,.fm .form-select:focus{border-color:var(--k);box-shadow:0 0 0 3px rgba(14,16,19,.1)}
+.fm .form-control:focus,.fm .form-select:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
 .mp{display:block;width:100%;height:310px;border:0;border-radius:20px;box-shadow:var(--sh)}
 
 .fx{position:fixed;left:18px;bottom:18px;z-index:99;display:flex;flex-direction:column;gap:12px}
-.fx a{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;color:#fff!important;font-size:28px;box-shadow:0 8px 24px rgba(0,0,0,.38);transition:.3s}
-.fx a:hover{transform:scale(1.12)}
+.fx a{position:relative;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;color:#fff!important;font-size:26px;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:.25s ease}
+.fx a:hover{transform:scale(1.1)}
 .fx a::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid currentColor;animation:pl 2s infinite}
-.wa{background:linear-gradient(135deg,#25d366,#128c7e)}
-.cl{background:linear-gradient(135deg,#2b2f36,#000)}
+.wa{background:linear-gradient(135deg,#25d366,#16a34a)}
+.cl{background:linear-gradient(135deg,var(--acc2),var(--acc))}
 
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.in{opacity:1;transform:none}
 @keyframes sh{to{background-position:-200% 0}}
-@keyframes fl{50%{transform:translateY(26px) rotate(8deg)}}
+@keyframes fl{50%{transform:translateY(22px) rotate(6deg)}}
 @keyframes mq{to{transform:translateX(-50%)}}
-@keyframes pl{to{transform:scale(1.7);opacity:0}}
+@keyframes pl{to{transform:scale(1.65);opacity:0}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 
 @media(min-width:1400px){
@@ -241,13 +259,12 @@ section>.container{position:relative;z-index:2}
 .mob-btn{display:inline-flex}
 section{padding:64px 0}
 .fr::before{display:none}
-.ov,.ov.dk,.hero{background-attachment:scroll}
-.hero{min-height:72vh;text-align:center;padding:105px 0 50px}
+.hero{min-height:70vh;text-align:center;padding:105px 0 50px;background:linear-gradient(180deg,rgba(20,25,35,.68),rgba(20,25,35,.52)),url("css/p (1).jpeg") center/cover}
 .hero .lead{margin-inline:auto}
 .srv-img-wrap{height:195px}
 }
 @media(max-width:767px){
-section{padding:54px 0}
+section{padding:52px 0}
 .gl{grid-template-columns:repeat(3,1fr);gap:10px}
 .gl a{height:155px}
 .fm{padding:24px}
@@ -256,9 +273,9 @@ section{padding:54px 0}
 .art-modal .modal-body{padding:18px}
 }
 @media(max-width:575px){
-section{padding:46px 0}
-h1{font-size:1.8rem}
-h2{font-size:1.55rem}
+section{padding:44px 0}
+h1{font-size:1.78rem}
+h2{font-size:1.5rem}
 .gl{grid-template-columns:repeat(2,1fr);gap:8px}
 .gl a{height:135px;border-radius:12px}
 .bt{padding:11px 20px;font-size:14px}
@@ -271,7 +288,7 @@ h2{font-size:1.55rem}
 .ch{padding:7px 14px;font-size:.88rem;margin:4px}
 }
 @media(max-width:380px){
-h1{font-size:1.6rem}
+h1{font-size:1.58rem}
 .gl a{height:115px}
 .bt{width:100%;justify-content:center;margin:4px 0}
 }
@@ -297,7 +314,7 @@ h1{font-size:1.6rem}
 <li class="nav-item"><a class="nav-link" href="#faq">الأسئلة</a></li>
 <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
 </ul>
-<a class="bt lt sn me-2" style="background:#fff;color:#0e1013!important;border-color:#fff;padding:8px 16px;font-size:.9rem" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>0564689918</a>
+<a class="bt lt sn me-2" style="background:var(--acc);color:#fff!important;border-color:var(--acc);padding:8px 18px;font-size:.9rem" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>0564689918</a>
 </div>
 
 <button class="mob-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#mn" aria-controls="mn" aria-label="فتح القائمة">
@@ -308,7 +325,7 @@ h1{font-size:1.6rem}
 
 <div class="offcanvas offcanvas-start mob-menu" tabindex="-1" id="mn" aria-labelledby="mnLabel">
 <div class="offcanvas-header">
-<h5 class="offcanvas-title text-white m-0" id="mnLabel" style="font-family:'Lalezar';font-size:1.5rem">القائمة الرئيسية</h5>
+<h5 class="offcanvas-title text-white m-0" id="mnLabel" style="font-family:'Cairo',sans-serif;font-weight:800;font-size:1.35rem">القائمة الرئيسية</h5>
 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="إغلاق"></button>
 </div>
 <div class="offcanvas-body d-flex flex-column justify-content-between">
@@ -326,8 +343,8 @@ h1{font-size:1.6rem}
 <a class="mob-link" href="#contact"><span>تواصل معنا</span><i class="bi bi-chevron-left"></i></a>
 </div>
 <div class="mt-4 pt-2">
-<a class="bt sn w-100 justify-content-center mb-2" style="background:#fff;color:#0e1013!important;border-color:#fff" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>0564689918</a>
-<a class="bt sn w-100 justify-content-center" style="background:#25d366;border-color:#25d366;color:#fff!important" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>مراسلة واتساب</a>
+<a class="bt sn w-100 justify-content-center mb-2" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>0564689918</a>
+<a class="bt wa-btn sn w-100 justify-content-center" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>مراسلة واتساب</a>
 </div>
 </div>
 </div>
@@ -336,23 +353,23 @@ h1{font-size:1.6rem}
 <div class="container">
 <div class="col-lg-8 rv">
 <p class="ch"><i class="bi bi-geo-alt-fill"></i>عسير · أبها · خميس مشيط · محايل · نجران</p>
-<h1>قص وتكسير وتخريم <span class="gt">الخرسانة والجدران</span> بأحدث المعدات</h1>
-<p class="lead">دقة متناهية بدون اهتزاز أو تصدع في المبنى، لفتح الأبواب والشبابيك والمصاعد وتمديدات السباكة والتكييف بأحدث المناشير الجدارية والكور دريل في كافة مدن عسير ونجران.</p>
+<h1>قص وتخريم وتكسير <span class="gt">الخرسانة والجدران</span> بدقة ماسية</h1>
+<p class="lead">ننفّذ فتحات الأبواب والشبابيك والمصاعد وتمديدات التكييف والسباكة بدون اهتزاز أو تصدع في المبنى، بأحدث المناشير الجدارية وماكينات الكور دريل في كافة مدن عسير ونجران.</p>
 <div>
 <a class="bt lt sn" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>اتصل الآن</a>
-<a class="bt sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>واتساب</a>
+<a class="bt wa-btn sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>واتساب فوري</a>
 </div>
 </div>
 </div>
 </section>
 
-<section class="b-grid dk" id="stats" style="padding:52px 0">
+<section class="b-grid dk" id="stats" style="padding:48px 0">
 <div class="container">
 <div class="row g-3 text-center">
 <div class="col-6 col-lg-3 rv"><div class="st"><b data-n="9">0</b><span>مدن ومحافظات نغطيها</span></div></div>
-<div class="col-6 col-lg-3 rv"><div class="st"><b data-n="29">0</b><span>مشروع موثق بالصور</span></div></div>
+<div class="col-6 col-lg-3 rv"><div class="st"><b data-n="29">0</b><span>مشروعاً موثقاً بالصور</span></div></div>
 <div class="col-6 col-lg-3 rv"><div class="st"><b data-n="100">0</b><span>دقة وأمان هندسي %</span></div></div>
-<div class="col-6 col-lg-3 rv"><div class="st"><b data-n="24">0</b><span>استجابة سريعة طوال الأسبوع</span></div></div>
+<div class="col-6 col-lg-3 rv"><div class="st"><b data-n="24">0</b><span>ساعة استجابة طوال الأسبوع</span></div></div>
 </div>
 </div>
 </section>
@@ -362,8 +379,8 @@ h1{font-size:1.6rem}
 <section class="b-wave sp" id="services">
 <div class="container">
 <div class="hd rv">
-<h2>خدماتنا المتخصصة في قص وتخريم الخرسانة</h2>
-<p>نوفر منظومة متكاملة من أعمال القص والتخريم والتكسير الاحترافي للمباني السكنية والتجارية والمشاريع الحكومية في كافة مدن عسير ونجران، مع صورة توضيحية لكل خدمة من واقع أعمالنا الميدانية المنفذة على أرض الواقع.</p>
+<h2>خدماتنا في قص وتخريم الخرسانة</h2>
+<p>حلول ميدانية متكاملة للمباني السكنية والتجارية والمشاريع الحكومية في عسير ونجران، مدعومة بصور حقيقية من مواقع عملنا.</p>
 </div>
 <div class="row g-4" id="srv-grid"></div>
 </div>
@@ -372,8 +389,8 @@ h1{font-size:1.6rem}
 <section class="b-dot" id="solutions">
 <div class="container">
 <div class="hd rv">
-<h2>حلول هندسية متكاملة للتعديلات الإنشائية والمعمارية</h2>
-<p>سواء كنت في مرحلة التأسيس أو ترغب في تعديل مبنى قائم دون التأثير على سلامته الإنشائية، نقدم لك حلولاً مخصصة تناسب طبيعة كل مشروع وتوفر عليك الوقت وتكاليف الترميم الإضافية.</p>
+<h2>حلول هندسية للتعديلات الإنشائية والمعمارية</h2>
+<p>سواء كنت في مرحلة التأسيس أو تعدّل مبنى قائماً، نحافظ على سلامة الهيكل الإنشائي ونوفّر عليك تكاليف الترميم الإضافية.</p>
 </div>
 <div class="row align-items-center g-4">
 <div class="col-lg-6 rv">
@@ -484,24 +501,25 @@ h1{font-size:1.6rem}
 </div>
 </section>
 
-<section class="b-diag dk" id="why">
+<section class="b-dot" id="why">
 <div class="container">
-<div class="hd rv"><h2>لماذا تختار فريقنا في عسير ونجران؟</h2><p>نجمع بين الخبرة الميدانية الطويلة والمعدات الحديثة لنمنحك تجربة عمل مريحة ونتائج هندسية تفوق توقعاتك.</p></div>
+<div class="hd rv"><h2>لماذا تختار فريقنا في عسير ونجران؟</h2><p>نجمع بين الخبرة الميدانية والمعدات الحديثة لنمنحك تنفيذاً هادئاً ونتائج هندسية مضمونة.</p></div>
 <div class="row g-3" data-c="why"></div>
 </div>
 </section>
 
 <section class="b-wave" id="process">
 <div class="container">
-<div class="hd rv"><h2>خطوات العمل معنا بكل سهولة ووضوح</h2><p>نظام عمل احترافي ومنظم يبدأ من لحظة تواصلك معنا وحتى تسليم الموقع نظيفاً وجاهزاً للمرحلة التالية.</p></div>
+<div class="hd rv"><h2>خطوات العمل معنا بكل وضوح</h2><p>مسار عمل منظم يبدأ من تواصلك معنا وحتى تسليم الموقع نظيفاً وجاهزاً للتشطيب.</p></div>
 <div class="row g-3" data-c="process"></div>
 </div>
 </section>
 
 <section class="b-dot" id="works">
 <div class="container">
-<div class="hd rv"><h2>معرض أعمالنا الميدانية</h2><p>لقطات حقيقية موثقة من مواقع عملنا في محايل وأبها وخميس مشيط ونجران. اضغط على أي صورة لمشاهدتها بالحجم الكامل.</p></div>
+<div class="hd rv"><h2>معرض أعمالنا الميدانية</h2><p>لقطات حقيقية من مواقع عملنا في محايل وأبها وخميس مشيط ونجران. اضغط على أي صورة للتكبير.</p></div>
 <div class="gl" id="gl"></div>
+<div class="text-center mt-4 rv"><button type="button" class="bt sn" id="glToggle"><i class="bi bi-images"></i>عرض جميع الصور (29)</button></div>
 </div>
 </section>
 
@@ -587,9 +605,9 @@ h1{font-size:1.6rem}
 
 <section class="ov dk text-center" id="cta" style="--bg:url('css/p (7).jpeg')">
 <div class="container">
-<div class="hd rv"><h2>عندك تعديل خرساني أو فتحات جديدة؟ كلمنا الآن</h2><p>معاينة فورية وتقييم هندسي دقيق وسعر واضح ومناسب قبل بدء التنفيذ في جميع مدن الجنوب.</p></div>
+<div class="hd rv"><h2>عندك تعديل خرساني أو فتحات جديدة؟ تواصل معنا الآن</h2><p>معاينة فورية وتقييم هندسي دقيق وسعر واضح قبل بدء التنفيذ في جميع مدن الجنوب.</p></div>
 <a class="bt lt sn" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>اتصل مباشر: 0564689918</a>
-<a class="bt sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>تواصل واتساب الآن</a>
+<a class="bt wa-btn sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>تواصل واتساب الآن</a>
 </div>
 </section>
 
@@ -626,11 +644,11 @@ h1{font-size:1.6rem}
 </div>
 </section>
 
-<section class="b-grid dk" id="reviews">
+<section class="b-dot" id="reviews">
 <div class="container">
 <div class="hd rv">
 <h2>آراء عملائنا في عسير ونجران</h2>
-<p>ثقة عملائنا من أصحاب الفلل والمقاولين والمهندسين هي أكبر شهادة على جودة أعمالنا والتزامنا بالمواعيد.</p>
+<p>ثقة أصحاب الفلل والمقاولين والمهندسين هي أكبر شهادة على جودة أعمالنا والتزامنا بالمواعيد.</p>
 </div>
 <div class="row g-3">
 <div class="col-md-4 rv">
@@ -658,9 +676,9 @@ h1{font-size:1.6rem}
 </div>
 </section>
 
-<section class="b-diag dk" id="safe">
+<section class="b-wave" id="safe">
 <div class="container">
-<div class="hd rv"><h2>معايير الجودة والسلامة المهنية</h2><p>سلامة موقعك وطاقم العمل وحماية الهيكل الإنشائي أولوية قصوى في كل مشروع نتولاه.</p></div>
+<div class="hd rv"><h2>معايير الجودة والسلامة المهنية</h2><p>سلامة موقعك وطاقم العمل وحماية الهيكل الإنشائي أولوية قصوى في كل مشروع.</p></div>
 <div class="row g-3" data-c="safe"></div>
 </div>
 </section>
@@ -675,7 +693,7 @@ h1{font-size:1.6rem}
 </div>
 </section>
 
-<section style="padding:22px 0;background:#0e1013" aria-hidden="true">
+<section style="padding:22px 0;background:#141923" aria-hidden="true">
 <div class="mq"><div id="mq" class="dk"></div></div>
 </section>
 
@@ -726,9 +744,9 @@ h1{font-size:1.6rem}
 
 <section class="ov dk text-center" id="final" style="--bg:url('css/p (13).jpeg')">
 <div class="container">
-<div class="hd rv"><h2>جاهزون لتنفيذ مشروعك في كل مدن عسير ونجران</h2><p>فريق محترف ومعدات حديثة في خدمتك على مدار الأسبوع. تواصل معنا الآن واحصل على أفضل جودة وأنسب سعر.</p></div>
+<div class="hd rv"><h2>جاهزون لتنفيذ مشروعك في كل مدن عسير ونجران</h2><p>فريق محترف ومعدات حديثة في خدمتك طوال الأسبوع. تواصل معنا الآن للحصول على أفضل جودة وأنسب سعر.</p></div>
 <a class="bt lt sn" href="tel:+966564689918"><i class="bi bi-telephone-fill"></i>اتصل الآن</a>
-<a class="bt sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>راسلنا واتساب</a>
+<a class="bt wa-btn sn" href="https://wa.me/966564689918" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>راسلنا واتساب</a>
 </div>
 </section>
 
@@ -925,7 +943,16 @@ document.querySelectorAll('[data-c]').forEach(r=>{
   r.innerHTML=C[r.dataset.c].map(([i,t,d])=>`<div class="col-sm-6 col-lg-3 rv"><div class="cd sn"><i class="bi bi-${i} ic"></i><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 });
 
-$('#gl').innerHTML=Array.from({length:29},(_,i)=>`<a href="${P(i+1)}" data-bs-toggle="modal" data-bs-target="#lb" class="rv"><img src="${P(i+1)}" alt="أعمال قص وتكسير وتخريم خرسانة في عسير رقم ${i+1}" loading="lazy"></a>`).join('');
+$('#gl').innerHTML=Array.from({length:29},(_,i)=>`<a href="${P(i+1)}" data-bs-toggle="modal" data-bs-target="#lb" class="rv${i>=12?' gl-hidden':''}"><img src="${P(i+1)}" alt="أعمال قص وتكسير وتخريم خرسانة في عسير رقم ${i+1}" loading="lazy"></a>`).join('');
+const glToggle=$('#glToggle');
+if(glToggle){
+  glToggle.onclick=()=>{
+    const gl=$('#gl');
+    const expanded=gl.classList.toggle('show-all');
+    glToggle.innerHTML=expanded?'<i class="bi bi-chevron-up"></i>عرض صور أقل':'<i class="bi bi-images"></i>عرض جميع الصور (29)';
+    if(expanded)gl.querySelectorAll('.gl-hidden').forEach(el=>el.classList.add('in'));
+  };
+}
 $('#mq').innerHTML=[...K,...K].map(k=>`<span class="ch">${k}</span>`).join('');
 $('#yr').textContent=new Date().getFullYear();
 
